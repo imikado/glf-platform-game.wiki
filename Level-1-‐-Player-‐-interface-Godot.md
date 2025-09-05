@@ -10,6 +10,7 @@ ON peut remarquer avec l’icone
 Mais on va regarder ça en détail après
 
 # zoom sur l'arbre de noeuds
+
 <img width="225" height="360" alt="image" src="https://github.com/user-attachments/assets/31d75a1a-27c9-4f3d-a01f-07701b9f0519" />
 
 **Player**
@@ -41,6 +42,7 @@ Mais j’y reviendrais en détail plus tard
 
 # AnimationPlayer
 ## Intro
+
 <img width="964" height="390" alt="image" src="https://github.com/user-attachments/assets/a3dc29bc-d1f7-409f-8354-5635f62b4d2b" />
 
 En cliquant sur cet objet, on peut voir, en bas un block d'édition de ces animations, on va voir comment elle fonctionne en détail
@@ -65,7 +67,9 @@ Pour animer notre personnage: donner l'impression qu'il marche par exemple, on u
 Pour les jeux vidéos, vous avez peut etre deja entendu parlé de "sprite" ce sont des images contenant plusieurs déclinaison de l'objet animé, ici notre personnage
 
 En selectionnant dans le menu déroulant "walking" vous voyez l'abre des élements concernés par cette animation précisément
+
 <img width="752" height="252" alt="image" src="https://github.com/user-attachments/assets/80f6463a-61d3-49a0-a712-dc3cf007846f" />
+
 Vous voyez que l'objet racine est Sprite2D qui est l'image du personnage
 et vous voyez en dessous plusieurs lignes permettant de modifier dans cette timeline le/les propriétés
 Sur la sous ligne "texture", cliquer que le petit losance blanc qui est positionnée à la première seconde, et vous verrez dans le paneau de droite, onglet "inspector" 
