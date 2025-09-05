@@ -94,6 +94,23 @@ on indique que cette image contient 3 animations, il faudra donc la diviser en 3
 Enfin vous avez "frame"
 La c 'est le cour de cette animation, on va toutes les N secondes décidée de positionner comme un masque sur la Nème partie de l'image
 la vous ne voyez pas de losange blanc, mais des ptits carrés représentant justement ce "morceau" de l'animation
-et en cliquant sur chaque carré, à droite, dans l'inspecteeur vous verrez 0, puis 1, puis 2..
+et en cliquant sur chaque carré, à droite, dans l'inspecteeur vous verrez 0, puis 1, puis 2.. (en informatique: on commence à compter à partir de zéro)
+
+Vous pouvez tester cette animation avec les boutons en haut de ce bloc: carré pour stopper, triangle pour lecture..
+comme ceci vous pouvez déplacer les ptits carrés pour éloigner les changements d'image pour rendre l'animation plus ou moins saccadés/fluide
+Ca permet egalement à partir d'un jeu de N déclinaisons de les alterner à son souhait
+
+## Animation de l'image + activation d'une zone de collision
+
+ON a vu précedement la partie animation, selectionnez l'animation "use-magick-stick"
+Vous voyez, ça ressemble à la précedente avec une partie en plus concernant l'objet "magickStick"
+
+<img width="547" height="361" alt="image" src="https://github.com/user-attachments/assets/74250e5f-ae8f-43a8-8f8c-ce4093fa05c1" />
+
+En plus d'animer l'image avec une autre image (celle utilisant le baton), on va activer au moment de l'impact une zone pour detecter si on touche un enemi
+Vous voyez que l'on a sous 
+
+
+ 
 
 
