@@ -77,7 +77,8 @@ Vous voyez plusieurs éléments:
 - Value: ici , comme on est sur la texture, vous voyez la totalité de l'image utilisée dans ce sprite*
 - Easing: pas pertinent ici
 
-*dans cette image vous voyez que c'est comme j'indiquais avant la meme image en plusieurs déclinaision à plusiuers étapes de l'animation
+>*dans cette image vous voyez que c'est comme j'indiquais avant la meme image en plusieurs déclinaision à plusiuers étapes de l'animation
+
 Cette meme image est un export dans Krita avec le plugin https://github.com/imikado/kritaSpritesheetManager
 Il permet d'exporter une animation sous forme de sprite: mettant les déclinaisons les unes à coté des autres, de gauche à droite
 Donc ici on indique: on va faire une animation en utilisant tel texture, vous pouvez changer celle ci en glissant une image sur cet icone de texture, ou en cliquant sur la ptite fleche , selectionnant load et choisir l'image .png de votre choix
