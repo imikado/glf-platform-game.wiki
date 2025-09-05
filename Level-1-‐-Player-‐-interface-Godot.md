@@ -40,6 +40,52 @@ et en fonction du status à cet instant on va définir ce qu’il a le droit de 
 Mais j’y reviendrais en détail plus tard
 
 # AnimationPlayer
+## Intro
 <img width="964" height="390" alt="image" src="https://github.com/user-attachments/assets/a3dc29bc-d1f7-409f-8354-5635f62b4d2b" />
 
-En cliquant sur cet objet, on peut voir en bas cette fenêtre, on va voir comment elle fonctionne en détail
+En cliquant sur cet objet, on peut voir, en bas un block d'édition de ces animations, on va voir comment elle fonctionne en détail
+Pour information, vous avec [ici](https://docs.godotengine.org/fr/4.x/tutorials/animation/introduction.html) la doc officiel de Godot sur animationPlayer,
+Dans cette doc je vais juste expliquer ce qui nous interesse dans ce jeu
+
+Dans le menu déroulant vous voyez plusieurs entrées 
+- Reset
+- idle
+- use-magick-stick
+- ..
+- walking
+Elles correspondent aux animations présentes ici pour notre player: attente, marcher, utiliser son baton magique..
+
+On a ici 2 types d'animation: 
+- uniquement animation de l'image
+- animation de l'image + activation d'une zone de colision pour l'utilisation du baton
+
+## Animation de l'image uniquement
+Pour animer notre personnage: donner l'impression qu'il marche par exemple, on utilise une techno éprouvée, celle utilisé par les premiers dessin animée où on enchain des images les unes apres les autres, donnant cette impression d'animation
+
+Pour les jeux vidéos, vous avez peut etre deja entendu parlé de "sprite" ce sont des images contenant plusieurs déclinaison de l'objet animé, ici notre personnage
+
+En selectionnant dans le menu déroulant "walking" vous voyez l'abre des élements concernés par cette animation précisément
+<img width="752" height="252" alt="image" src="https://github.com/user-attachments/assets/80f6463a-61d3-49a0-a712-dc3cf007846f" />
+Vous voyez que l'objet racine est Sprite2D qui est l'image du personnage
+et vous voyez en dessous plusieurs lignes permettant de modifier dans cette timeline le/les propriétés
+Sur la sous ligne "texture", cliquer que le petit losance blanc qui est positionnée à la première seconde, et vous verrez dans le paneau de droite, onglet "inspector" 
+<img width="477" height="375" alt="image" src="https://github.com/user-attachments/assets/7c2a1656-a540-4793-99b9-2d568503af9e" />
+Vous voyez plusieurs éléments:
+- Time: pour indiquer à quel seconde on a cette modification de la propriété
+- Value: ici , comme on est sur la texture, vous voyez la totalité de l'image utilisée dans ce sprite*
+- Easing: pas pertinent ici
+* dans cette image vous voyez que c'est comme j'indiquais avant la meme image en plusieurs déclinaision à plusiuers étapes de l'animation
+Cette meme image est un export dans Krita avec le plugin https://github.com/imikado/kritaSpritesheetManager
+Il permet d'exporter une animation sous forme de sprite: mettant les déclinaisons les unes à coté des autres, de gauche à droite
+Donc ici on indique: on va faire une animation en utilisant tel texture, vous pouvez changer celle ci en glissant une image sur cet icone de texture, ou en cliquant sur la ptite fleche , selectionnant load et choisir l'image .png de votre choix
+
+Ensuite vous avez une ligne "hframes"
+Ici, vous n'avez encore qu'une seule valeur modifiée, comme pour texture, et en cliquant sur le ptit losange blanc, vous voyez en valeur 3
+on indique que cette image contient 3 animations, il faudra donc la diviser en 3 de taille égales
+
+Enfin vous avez "frame"
+La c 'est le cour de cette animation, on va toutes les N secondes décidée de positionner comme un masque sur la Nème partie de l'image
+la vous ne voyez pas de losange blanc, mais des ptits carrés représentant justement ce "morceau" de l'animation
+et en cliquant sur chaque carré, à droite, dans l'inspecteeur vous verrez 0, puis 1, puis 2..
+
+
