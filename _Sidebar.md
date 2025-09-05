@@ -4,7 +4,7 @@
 
 Niveau 1
 * Player
-* * [Interface Godot - en cours](Level-1-%E2%80%90-H%C3%A9ros-%E2%80%90-interface-Godot)
+* * [Interface Godot - en cours](Level-1-‐-Player-‐-interface-Godot)
 * * [code du joueur - todo]()
 * Niveau
 * * [Level design - en cours](Level-1-%E2%80%90-Level-%E2%80%90-level-design)
